@@ -429,7 +429,8 @@
     if (RG[k]) {
       const c = pre() + CLIP[k](); soin(k); toast(MOTS[k]);
       // Besoin de sortir (v0.16.5) : il se soulage, puis on le voit vraiment partir en balade et revenir.
-      if (c === pre() + 'caca') jouer(c, () => setTimeout(() => jouer(pre() + 'sortir'), 50)); else jouer(c);
+      // Seul le bébé enchaîne les deux clips : pour l'ado et l'adulte, le clip « caca » montre déjà la sortie (v0.17.1).
+      if (c === 'caca') jouer(c, () => setTimeout(() => jouer('sortir'), 50)); else jouer(c);
     }
   }
   $('dragon').addEventListener('click', onClick);

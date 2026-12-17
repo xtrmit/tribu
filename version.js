@@ -1,1 +1,1 @@
-self.TRIBU_VERSION = '0.17.0';
+self.TRIBU_VERSION = '0.17.1';
